@@ -13,11 +13,10 @@ A **Product-Focused Software Engineer** with experience building scalable, produ
 ### 👨‍💻 About Me
 
 * 🎓 **Education:** Final-year B.Tech in Computer Science & Engineering at Graphic Era University (Graduating May 2026).
-* 💼 **Experience:** Joining **Intrix** (Cybersecurity Startup) as an Independent Contractor this April!
+* 💼 **Experience:** Independent Contractor at **Intrix** (Cybersecurity Startup) starting April 2026!
 * 🚀 **Specialization:** Building workflow-driven systems and maintainable architectures using **Next.js, React, and Node.js**.
-* 🚧 **Currently Building:** An Omegle-style anonymous chat application and an AI-powered shopping assistant for e-commerce.
-* 🗣️ **Active Goal:** Refining my English communication skills to collaborate seamlessly with global remote teams.
-* ⚡ **Outside of Code:** I'm always brainstorming the next big startup idea, gaming on my PC, or cheering for M.S. Dhoni and the Indian cricket team!
+* 📚 **Currently Learning:** Advanced System Design, scalable backend architectures, and core software engineering principles.
+* ⚡ **Outside of Code:** I enjoy exploring new SaaS product strategies, gaming on my PC, and cheering for M.S. Dhoni and the Indian cricket team!
 
 ---
 
